@@ -1,0 +1,41 @@
+{
+  "rpc_host": "mainnet-rpc.rayls.com",
+  "chainId": 72957,
+  "block": 16731238,
+  "hash": "0x0acde2b0f1a6f388e6ef8d5bffe696172f223f67150a903b59489b244d69f98d",
+  "time_utc": "2026-12-18T19:16:58",
+  "reads": {
+    "escrow.circulatingUSDr()": {
+      "error": "{'code': 3, 'message': 'execution reverted'}"
+    },
+    "escrow.requiredUsdcEBacking()": {
+      "error": "{'code': 3, 'message': 'execution reverted'}"
+    },
+    "escrow.withdrawableSurplus()": {
+      "raw": 990961372,
+      "scaled": 990.961372
+    },
+    "usdcE.balanceOf(escrow)": {
+      "raw": 24893355360,
+      "scaled": 24893.35536
+    },
+    "usdcE.decimals()": {
+      "raw": 6,
+      "scaled": 6
+    },
+    "usdr.totalSupply()": {
+      "raw": 23902393988933504401529,
+      "scaled": 23902.393988933505
+    },
+    "usdr.decimals()": {
+      "raw": 18,
+      "scaled": 18
+    },
+    "escrow.minterBurner()": {
+      "raw": "0x00000000000000000000000007e17e17e17e17e17e17e17e17e17e17e17e17e6",
+      "address": "0x07e17e17e17e17e17e17e17e17e17e17e17e17e6"
+    }
+  },
+  "code_bytes_escrow": 163,
+  "code_bytes_minterBurner": 122
+}

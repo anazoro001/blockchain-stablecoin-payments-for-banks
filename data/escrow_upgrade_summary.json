@@ -1,0 +1,88 @@
+{
+  "retrieved_at_utc": "2026-12-18T20:02:14.515403+00:00",
+  "escrow": "0xD19A5e28FEd41FA289E92Ae61B9Bc5BD883DB0D2",
+  "current_implementation_read": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": "0x0000000000000000000000000a1688c05e9fabf09108b9dbfd25266342b188df"
+  },
+  "historical_implementation_read": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "error": {
+      "code": -32603,
+      "message": "state at block #13185988 is pruned"
+    }
+  },
+  "historical_block": 13185987,
+  "explorer_logs_scanned": 279,
+  "upgrade_events_found": 1,
+  "upgrade_events": [
+    {
+      "block": 2222014,
+      "timestamp": null,
+      "tx": "0x940a2ec2bf00983be96c51eb7ffbb027ab61905811e227e0b7270e00c3068d41",
+      "implementation": "0x0a1688c05e9fabf09108b9dbfd25266342b188df",
+      "raw_log": {
+        "address": {
+          "ens_domain_name": null,
+          "hash": "0xD19A5e28FEd41FA289E92Ae61B9Bc5BD883DB0D2",
+          "implementations": [
+            {
+              "address_hash": "0x0A1688C05e9Fabf09108b9dbFD25266342b188dF",
+              "name": "USDrEscrow"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "ERC1967Proxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "block_hash": "0x6c84b765b5c3c55b0444290e61d5de193a2804d5297e7526c1912608c850caaf",
+        "block_number": 2222014,
+        "block_timestamp": "2026-06-03T18:09:00.000000Z",
+        "data": "0x",
+        "decoded": {
+          "abi": {
+            "anonymous": false,
+            "inputs": [
+              {
+                "indexed": true,
+                "internalType": "address",
+                "name": "implementation",
+                "type": "address"
+              }
+            ],
+            "name": "Upgraded",
+            "type": "event"
+          },
+          "method_call": "Upgraded(address indexed implementation)",
+          "method_id": "bc7cd75a",
+          "parameters": [
+            {
+              "indexed": true,
+              "name": "implementation",
+              "type": "address",
+              "value": "0x0A1688C05e9Fabf09108b9dbFD25266342b188dF"
+            }
+          ]
+        },
+        "index": 1,
+        "smart_contract": null,
+        "topics": [
+          "0xbc7cd75a20ee27fd9adebab32041f755214dbc6bffa90cc0225b39da2e5c2d3b",
+          "0x0000000000000000000000000a1688c05e9fabf09108b9dbfd25266342b188df",
+          null,
+          null
+        ],
+        "transaction_hash": "0x940a2ec2bf00983be96c51eb7ffbb027ab61905811e227e0b7270e00c3068d41"
+      }
+    }
+  ]
+}

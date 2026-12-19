@@ -1,0 +1,20 @@
+{
+  "retrieved_at_utc": "2026-12-18T20:08:52.860117+00:00",
+  "rpc": "https://ethereum-rpc.publicnode.com",
+  "chain_id": 1,
+  "block_number": 26659527,
+  "block_hash": "0x01042e769f28efd5ac409a139393ee1c5c37a64883ce1204e6c5818c700d9f81",
+  "block_timestamp_utc": "2026-12-18T20:08:47+00:00",
+  "official_contract": "0x19623909EaC8E64eeB147283Ced945EB23B15C36",
+  "official_source": "https://qivalis.eu/trust-center/smart-contract-list",
+  "name": "qivalis EUR",
+  "symbol": "EURqi",
+  "decimals": 6,
+  "total_supply_raw": "6027900000",
+  "total_supply": "6027.9",
+  "contract_code_bytes": 170,
+  "eip1967_implementation_slot": "0x00000000000000000000000014ab161959c2e7da9b18690c3be060f5b44277fe",
+  "implementation_address": "0x14ab161959c2e7da9b18690c3be060f5b44277fe",
+  "paused": false,
+  "paused_read_error": null
+}

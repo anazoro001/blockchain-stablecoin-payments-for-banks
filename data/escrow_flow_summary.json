@@ -1,0 +1,16 @@
+{
+  "source": "https://explorer.rayls.com/api/v2",
+  "retrieved_at_utc": "2026-12-18T19:50:31.500662+00:00",
+  "from_block": 13185988,
+  "start_utc": "2026-10-24T00:00:00",
+  "end_utc_exclusive": "2026-12-19T00:00:00",
+  "incoming_count": 30,
+  "outgoing_count": 10,
+  "incoming_raw": 1447180390,
+  "outgoing_raw": 2581246664,
+  "net_raw": -1134066274,
+  "incoming_usdce": "1447.180390",
+  "outgoing_usdce": "2581.246664",
+  "net_usdce": "-1134.066274",
+  "matches_snapshot_change": true
+}

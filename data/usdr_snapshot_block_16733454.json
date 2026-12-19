@@ -1,0 +1,23 @@
+{
+  "retrieved_at_utc": "2026-12-18T20:05:04.910193+00:00",
+  "chain_id": 72957,
+  "block_number": 16733454,
+  "block_hash": "0x53badbe7930261cf717d0ad60f10c696686da1b43dcf2e4c8c75406f21456cb7",
+  "block_timestamp_utc": "2026-12-18T20:05:02+00:00",
+  "usdce_decimals": 6,
+  "usdr_decimals": 18,
+  "usdce_balance_raw": "24893355360",
+  "usdr_supply_raw": "23902393988933504401529",
+  "circulating_usdr_raw": "23902393988933504401529",
+  "required_usdce_backing_raw": "23902393988",
+  "withdrawable_surplus_raw": "990961372",
+  "usdce_balance": "24893.35536",
+  "usdr_total_supply": "23902.393988933504401529",
+  "circulating_usdr": "23902.393988933504401529",
+  "required_usdce_backing": "23902.393988",
+  "withdrawable_surplus": "990.961372",
+  "escrow_to_supply_ratio_percent": "104.145866608697428986573394680320664214068319543550918821972",
+  "circulating_matches_supply": true,
+  "required_matches_supply_truncated": true,
+  "surplus_matches_balance_minus_required": true
+}

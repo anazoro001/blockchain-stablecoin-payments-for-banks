@@ -1,0 +1,21 @@
+{
+  "retrieved_at_utc": "2026-12-18T20:13:46.866021+00:00",
+  "network": "ethereum",
+  "rpc": "https://ethereum-rpc.publicnode.com",
+  "chain_id": 1,
+  "block_number": 26659551,
+  "block_hash": "0x74430870a4e41afb7a7b3097be949786f4b741ef0c78d40988dbd20f6621addd",
+  "block_timestamp_utc": "2026-12-18T20:13:35+00:00",
+  "contract": "0xb2906cCED1b2c8330480414CeFA1eb52bDBd73A3",
+  "official_source": "https://www.jpmorgan.com/kinexys/jpm-coin",
+  "name": "JPMD",
+  "symbol": "JPMD",
+  "decimals": 2,
+  "total_supply_raw": "0",
+  "total_supply": "0",
+  "contract_code_bytes": 170,
+  "eip1967_implementation_slot": "0x000000000000000000000000390eae68465090e8a1e4b202b5ccb6ae3142583f",
+  "implementation_address": "0x390eae68465090e8a1e4b202b5ccb6ae3142583f",
+  "paused": true,
+  "paused_read_error": null
+}

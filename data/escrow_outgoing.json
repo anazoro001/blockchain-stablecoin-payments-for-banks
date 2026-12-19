@@ -1,0 +1,112 @@
+[
+  {
+    "tx": "0x5a6021292d0ab731af901d0141dcb2f1d995d6b0607e346939e2f450e01eab5e",
+    "block": 13207445,
+    "block_hash": "0xadd72c1bf5bf96e88ad04415e578d5083d74a38898572ff712c8a0f8bb329f43",
+    "log_index": 4,
+    "timestamp": "2026-10-25T16:27:33.000000Z",
+    "from": "0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+    "to": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+    "raw_amount": 298000000,
+    "amount": "298"
+  },
+  {
+    "tx": "0x74c3cadff64f2bb53830a8773bd099477f73f476aedee85cbd92f5dc6ce1d351",
+    "block": 13209382,
+    "block_hash": "0xc9bb4769c511a6689f2d351e281dd28f985628fb1223691a0e2728e6eb395443",
+    "log_index": 4,
+    "timestamp": "2026-10-25T17:11:18.000000Z",
+    "from": "0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+    "to": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+    "raw_amount": 187000000,
+    "amount": "187"
+  },
+  {
+    "tx": "0x5c615b939648c4fb049da6a192ee5c1b0a356a717425968f06066ab9ae2e5cc4",
+    "block": 13286194,
+    "block_hash": "0xd3b10be0be14664fc1df64cbfc5c1a2515a72c189521fdba1dab9a91ddfc12be",
+    "log_index": 4,
+    "timestamp": "2026-10-26T23:42:24.000000Z",
+    "from": "0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+    "to": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+    "raw_amount": 2109733,
+    "amount": "2.109733"
+  },
+  {
+    "tx": "0x512a7be0e31d8a587c9306884a52537300bf16df466127845ec6e5445a597d4e",
+    "block": 13907953,
+    "block_hash": "0x9b68798b486708167d8de20e7a7b15acbba61f838340dc9e86575def8476acfb",
+    "log_index": 4,
+    "timestamp": "2026-11-05T16:00:37.000000Z",
+    "from": "0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+    "to": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+    "raw_amount": 1000000,
+    "amount": "1"
+  },
+  {
+    "tx": "0x7d42e1574af7c6e43c7e49ada79b34cc7b19f615bcaecf808276fa172976e144",
+    "block": 13908316,
+    "block_hash": "0xfa75260060b7fbf6bfb96dee353aeb66cf568d0a1909dfa2ebc06e995081512b",
+    "log_index": 4,
+    "timestamp": "2026-11-05T16:08:41.000000Z",
+    "from": "0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+    "to": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+    "raw_amount": 200000,
+    "amount": "0.2"
+  },
+  {
+    "tx": "0xabda9e7c617abd64d260acea1ae7f7b7b135ef090451abfb064f91bf2ee48c65",
+    "block": 14417406,
+    "block_hash": "0x1b2ad24285257f053b53cc366746297bd124b2e120fe2b47df9b08498d98a6f4",
+    "log_index": 4,
+    "timestamp": "2026-11-13T14:14:48.000000Z",
+    "from": "0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+    "to": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+    "raw_amount": 530000000,
+    "amount": "530"
+  },
+  {
+    "tx": "0xbc47129b0316b100fd8e0eda88f0478556deed88959862d6160c3874874d7038",
+    "block": 14934292,
+    "block_hash": "0x3f3ac18daad80807998aef5b9ff940d85f320f1caff9ae48b4728564a1dda4e9",
+    "log_index": 4,
+    "timestamp": "2026-11-21T15:08:19.000000Z",
+    "from": "0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+    "to": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+    "raw_amount": 500000000,
+    "amount": "500"
+  },
+  {
+    "tx": "0xfcf91f167ed52138d9899f1dba8fdc7e09814188032533ffdfd61aca4859342b",
+    "block": 15962825,
+    "block_hash": "0xa727d6dd9a887ce702a0fcff3d94657b1667cf3a5f48dabf29b0985bd7e28507",
+    "log_index": 4,
+    "timestamp": "2026-12-07T07:53:06.000000Z",
+    "from": "0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+    "to": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+    "raw_amount": 85249559,
+    "amount": "85.249559"
+  },
+  {
+    "tx": "0x126b67cc3a2875beb1d5a3e4c9a9b23260bfcc82bd702839dece41d44b25645f",
+    "block": 16334735,
+    "block_hash": "0xb241fd7abc1ed73ca302fb6effdbb375fba691ea4d35d1e6b430d9b00384a707",
+    "log_index": 4,
+    "timestamp": "2026-12-12T20:52:26.000000Z",
+    "from": "0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+    "to": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+    "raw_amount": 4411561,
+    "amount": "4.411561"
+  },
+  {
+    "tx": "0x128287382639b654f9ba12ce215a0005933e376d9fb9c3a8bf869def418311a1",
+    "block": 16588344,
+    "block_hash": "0x5b10096dc1ef9b023ba8b8410b1ebde0e55211be7930e0b5f925f8f614a67998",
+    "log_index": 4,
+    "timestamp": "2026-12-16T15:52:08.000000Z",
+    "from": "0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+    "to": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+    "raw_amount": 973275811,
+    "amount": "973.275811"
+  }
+]
