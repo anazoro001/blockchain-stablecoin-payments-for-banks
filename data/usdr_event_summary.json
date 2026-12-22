@@ -1,0 +1,11 @@
+{
+  "source": "https://explorer.rayls.com/api/v2",
+  "retrieved_at_utc": "2026-12-19T16:04:58.407636+00:00",
+  "unique_transactions": 40,
+  "flow_matches": 40,
+  "mint_matches": 30,
+  "burn_matches": 10,
+  "mint_mismatches": 0,
+  "burn_mismatches": 0,
+  "errors": 0
+}

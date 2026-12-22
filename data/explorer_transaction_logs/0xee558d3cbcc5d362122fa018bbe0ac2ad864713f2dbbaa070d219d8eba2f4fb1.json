@@ -1,0 +1,655 @@
+[
+  {
+    "items": [
+      {
+        "address": {
+          "ens_domain_name": null,
+          "hash": "0x9001dbe4D68d36ab87923A2a9Dfb0c745fd25001",
+          "implementations": [
+            {
+              "address_hash": "0xB1EeAD6959cb5bB9B20417d6689922523B2B86C3",
+              "name": "FiatTokenV2_2"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "FiatTokenProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967_oz",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "block_hash": "0x84cc5419cd06d952317beb622575ed9a0bcdf731cbf153979b61d9c17de70c64",
+        "block_number": 15448881,
+        "block_timestamp": "2026-11-29T15:18:31.000000Z",
+        "data": "0x00000000000000000000000000000000000000000000000000000000045cb2e8",
+        "decoded": {
+          "abi": {
+            "anonymous": false,
+            "inputs": [
+              {
+                "indexed": true,
+                "internalType": "address",
+                "name": "from",
+                "type": "address"
+              },
+              {
+                "indexed": true,
+                "internalType": "address",
+                "name": "to",
+                "type": "address"
+              },
+              {
+                "indexed": false,
+                "internalType": "uint256",
+                "name": "value",
+                "type": "uint256"
+              }
+            ],
+            "name": "Transfer",
+            "type": "event"
+          },
+          "method_call": "Transfer(address indexed from, address indexed to, uint256 value)",
+          "method_id": "ddf252ad",
+          "parameters": [
+            {
+              "indexed": true,
+              "name": "from",
+              "type": "address",
+              "value": "0x5D1C636aB61782BEb04cC685922F0197758a81Aa"
+            },
+            {
+              "indexed": true,
+              "name": "to",
+              "type": "address",
+              "value": "0xD19A5e28FEd41FA289E92Ae61B9Bc5BD883DB0D2"
+            },
+            {
+              "indexed": false,
+              "name": "value",
+              "type": "uint256",
+              "value": "73183976"
+            }
+          ]
+        },
+        "index": 0,
+        "smart_contract": {
+          "ens_domain_name": null,
+          "hash": "0x4208D6E27538189bB48E603D6123A94b8Abe0A0b",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": null,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "topics": [
+          "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+          "0x0000000000000000000000005d1c636ab61782beb04cc685922f0197758a81aa",
+          "0x000000000000000000000000d19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+          null
+        ],
+        "transaction_hash": "0xee558d3cbcc5d362122fa018bbe0ac2ad864713f2dbbaa070d219d8eba2f4fb1"
+      },
+      {
+        "address": {
+          "ens_domain_name": null,
+          "hash": "0x0000000000000000000000000000000000000400",
+          "implementations": [],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": "USD Rayls",
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "block_hash": "0x84cc5419cd06d952317beb622575ed9a0bcdf731cbf153979b61d9c17de70c64",
+        "block_number": 15448881,
+        "block_timestamp": "2026-11-29T15:18:31.000000Z",
+        "data": "0x000000000000000000000000000000000000000000000003f7a1b66d3ab68000",
+        "decoded": {
+          "abi": null,
+          "method_call": "Mint(address indexed _destination, uint256 _amount)",
+          "method_id": "0f6798a5",
+          "parameters": [
+            {
+              "indexed": true,
+              "name": "_destination",
+              "type": "address",
+              "value": "0x1Df8885c0533f795BEeD7a2C62D3d1c24160987A"
+            },
+            {
+              "indexed": false,
+              "name": "_amount",
+              "type": "uint256",
+              "value": "73183976000000000000"
+            }
+          ]
+        },
+        "index": 1,
+        "smart_contract": {
+          "ens_domain_name": null,
+          "hash": "0x4208D6E27538189bB48E603D6123A94b8Abe0A0b",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": null,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "topics": [
+          "0x0f6798a560793a54c3bcfe86a93cde1e73087d944c0ea20544137d4121396885",
+          "0x0000000000000000000000001df8885c0533f795beed7a2c62d3d1c24160987a",
+          null,
+          null
+        ],
+        "transaction_hash": "0xee558d3cbcc5d362122fa018bbe0ac2ad864713f2dbbaa070d219d8eba2f4fb1"
+      },
+      {
+        "address": {
+          "ens_domain_name": null,
+          "hash": "0x0000000000000000000000000000000000000400",
+          "implementations": [],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": "USD Rayls",
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "block_hash": "0x84cc5419cd06d952317beb622575ed9a0bcdf731cbf153979b61d9c17de70c64",
+        "block_number": 15448881,
+        "block_timestamp": "2026-11-29T15:18:31.000000Z",
+        "data": "0x000000000000000000000000000000000000000000000003f7a1b66d3ab68000",
+        "decoded": {
+          "abi": null,
+          "method_call": "Transfer(address indexed from, address indexed to, uint256 value)",
+          "method_id": "ddf252ad",
+          "parameters": [
+            {
+              "indexed": true,
+              "name": "from",
+              "type": "address",
+              "value": "0x0000000000000000000000000000000000000000"
+            },
+            {
+              "indexed": true,
+              "name": "to",
+              "type": "address",
+              "value": "0x1Df8885c0533f795BEeD7a2C62D3d1c24160987A"
+            },
+            {
+              "indexed": false,
+              "name": "value",
+              "type": "uint256",
+              "value": "73183976000000000000"
+            }
+          ]
+        },
+        "index": 2,
+        "smart_contract": {
+          "ens_domain_name": null,
+          "hash": "0x4208D6E27538189bB48E603D6123A94b8Abe0A0b",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": null,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "topics": [
+          "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+          "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "0x0000000000000000000000001df8885c0533f795beed7a2c62d3d1c24160987a",
+          null
+        ],
+        "transaction_hash": "0xee558d3cbcc5d362122fa018bbe0ac2ad864713f2dbbaa070d219d8eba2f4fb1"
+      },
+      {
+        "address": {
+          "ens_domain_name": null,
+          "hash": "0x07E17E17E17E17e17E17e17e17e17e17E17E17E6",
+          "implementations": [
+            {
+              "address_hash": "0x07e17E17E17E17E17E17e17E17e17E17E17e17E7",
+              "name": "NativeTokenController"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "ERC1967Proxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "block_hash": "0x84cc5419cd06d952317beb622575ed9a0bcdf731cbf153979b61d9c17de70c64",
+        "block_number": 15448881,
+        "block_timestamp": "2026-11-29T15:18:31.000000Z",
+        "data": "0x000000000000000000000000000000000000000000000003f7a1b66d3ab68000",
+        "decoded": {
+          "abi": {
+            "anonymous": false,
+            "inputs": [
+              {
+                "indexed": true,
+                "internalType": "address",
+                "name": "caller",
+                "type": "address"
+              },
+              {
+                "indexed": true,
+                "internalType": "address",
+                "name": "to",
+                "type": "address"
+              },
+              {
+                "indexed": false,
+                "internalType": "uint256",
+                "name": "amount",
+                "type": "uint256"
+              }
+            ],
+            "name": "Minted",
+            "type": "event"
+          },
+          "method_call": "Minted(address indexed caller, address indexed to, uint256 amount)",
+          "method_id": "9d228d69",
+          "parameters": [
+            {
+              "indexed": true,
+              "name": "caller",
+              "type": "address",
+              "value": "0xD19A5e28FEd41FA289E92Ae61B9Bc5BD883DB0D2"
+            },
+            {
+              "indexed": true,
+              "name": "to",
+              "type": "address",
+              "value": "0x1Df8885c0533f795BEeD7a2C62D3d1c24160987A"
+            },
+            {
+              "indexed": false,
+              "name": "amount",
+              "type": "uint256",
+              "value": "73183976000000000000"
+            }
+          ]
+        },
+        "index": 3,
+        "smart_contract": {
+          "ens_domain_name": null,
+          "hash": "0x4208D6E27538189bB48E603D6123A94b8Abe0A0b",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": null,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "topics": [
+          "0x9d228d69b5fdb8d273a2336f8fb8612d039631024ea9bf09c424a9503aa078f0",
+          "0x000000000000000000000000d19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+          "0x0000000000000000000000001df8885c0533f795beed7a2c62d3d1c24160987a",
+          null
+        ],
+        "transaction_hash": "0xee558d3cbcc5d362122fa018bbe0ac2ad864713f2dbbaa070d219d8eba2f4fb1"
+      },
+      {
+        "address": {
+          "ens_domain_name": null,
+          "hash": "0xD19A5e28FEd41FA289E92Ae61B9Bc5BD883DB0D2",
+          "implementations": [
+            {
+              "address_hash": "0x0A1688C05e9Fabf09108b9dbFD25266342b188dF",
+              "name": "USDrEscrow"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "ERC1967Proxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "block_hash": "0x84cc5419cd06d952317beb622575ed9a0bcdf731cbf153979b61d9c17de70c64",
+        "block_number": 15448881,
+        "block_timestamp": "2026-11-29T15:18:31.000000Z",
+        "data": "0x00000000000000000000000000000000000000000000000000000000045cb2e8000000000000000000000000000000000000000000000003f7a1b66d3ab68000",
+        "decoded": {
+          "abi": {
+            "anonymous": false,
+            "inputs": [
+              {
+                "indexed": true,
+                "internalType": "address",
+                "name": "from",
+                "type": "address"
+              },
+              {
+                "indexed": true,
+                "internalType": "address",
+                "name": "recipient",
+                "type": "address"
+              },
+              {
+                "indexed": false,
+                "internalType": "uint256",
+                "name": "usdceIn",
+                "type": "uint256"
+              },
+              {
+                "indexed": false,
+                "internalType": "uint256",
+                "name": "usdrOut",
+                "type": "uint256"
+              }
+            ],
+            "name": "SwapUsdceForUsdr",
+            "type": "event"
+          },
+          "method_call": "SwapUsdceForUsdr(address indexed from, address indexed recipient, uint256 usdceIn, uint256 usdrOut)",
+          "method_id": "48644a6a",
+          "parameters": [
+            {
+              "indexed": true,
+              "name": "from",
+              "type": "address",
+              "value": "0x5D1C636aB61782BEb04cC685922F0197758a81Aa"
+            },
+            {
+              "indexed": true,
+              "name": "recipient",
+              "type": "address",
+              "value": "0x1Df8885c0533f795BEeD7a2C62D3d1c24160987A"
+            },
+            {
+              "indexed": false,
+              "name": "usdceIn",
+              "type": "uint256",
+              "value": "73183976"
+            },
+            {
+              "indexed": false,
+              "name": "usdrOut",
+              "type": "uint256",
+              "value": "73183976000000000000"
+            }
+          ]
+        },
+        "index": 4,
+        "smart_contract": {
+          "ens_domain_name": null,
+          "hash": "0x4208D6E27538189bB48E603D6123A94b8Abe0A0b",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": null,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "topics": [
+          "0x48644a6a821b386b0f8b970c2b71b8e0bb4b89677a1ebe83b2f16fffb96ccf84",
+          "0x0000000000000000000000005d1c636ab61782beb04cc685922f0197758a81aa",
+          "0x0000000000000000000000001df8885c0533f795beed7a2c62d3d1c24160987a",
+          null
+        ],
+        "transaction_hash": "0xee558d3cbcc5d362122fa018bbe0ac2ad864713f2dbbaa070d219d8eba2f4fb1"
+      },
+      {
+        "address": {
+          "ens_domain_name": null,
+          "hash": "0x5D1C636aB61782BEb04cC685922F0197758a81Aa",
+          "implementations": [],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "USDrSwapComposer",
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "block_hash": "0x84cc5419cd06d952317beb622575ed9a0bcdf731cbf153979b61d9c17de70c64",
+        "block_number": 15448881,
+        "block_timestamp": "2026-11-29T15:18:31.000000Z",
+        "data": "0x00000000000000000000000000000000000000000000000000000000045cb2e8000000000000000000000000000000000000000000000003f7a1b66d3ab68000",
+        "decoded": {
+          "abi": {
+            "anonymous": false,
+            "inputs": [
+              {
+                "indexed": true,
+                "internalType": "address",
+                "name": "recipient",
+                "type": "address"
+              },
+              {
+                "indexed": false,
+                "internalType": "uint256",
+                "name": "usdceAmount",
+                "type": "uint256"
+              },
+              {
+                "indexed": false,
+                "internalType": "uint256",
+                "name": "usdrReceived",
+                "type": "uint256"
+              },
+              {
+                "indexed": true,
+                "internalType": "bytes32",
+                "name": "guid",
+                "type": "bytes32"
+              }
+            ],
+            "name": "SwappedForUSDr",
+            "type": "event"
+          },
+          "method_call": "SwappedForUSDr(address indexed recipient, uint256 usdceAmount, uint256 usdrReceived, bytes32 indexed guid)",
+          "method_id": "a199edc8",
+          "parameters": [
+            {
+              "indexed": true,
+              "name": "recipient",
+              "type": "address",
+              "value": "0x1Df8885c0533f795BEeD7a2C62D3d1c24160987A"
+            },
+            {
+              "indexed": false,
+              "name": "usdceAmount",
+              "type": "uint256",
+              "value": "73183976"
+            },
+            {
+              "indexed": false,
+              "name": "usdrReceived",
+              "type": "uint256",
+              "value": "73183976000000000000"
+            },
+            {
+              "indexed": true,
+              "name": "guid",
+              "type": "bytes32",
+              "value": "0x9b47df6e96aee5d2fa2a790e7ce90ac20a70ceb333d1b986c64808c70a13805b"
+            }
+          ]
+        },
+        "index": 5,
+        "smart_contract": {
+          "ens_domain_name": null,
+          "hash": "0x4208D6E27538189bB48E603D6123A94b8Abe0A0b",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": null,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "topics": [
+          "0xa199edc830ae0ec22c21ba6e49d71cad061148d27fb04a74caef8aa316567bd1",
+          "0x0000000000000000000000001df8885c0533f795beed7a2c62d3d1c24160987a",
+          "0x9b47df6e96aee5d2fa2a790e7ce90ac20a70ceb333d1b986c64808c70a13805b",
+          null
+        ],
+        "transaction_hash": "0xee558d3cbcc5d362122fa018bbe0ac2ad864713f2dbbaa070d219d8eba2f4fb1"
+      },
+      {
+        "address": {
+          "ens_domain_name": null,
+          "hash": "0x6F475642a6e85809B1c36Fa62763669b1b48DD5B",
+          "implementations": [],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "EndpointV2",
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "block_hash": "0x84cc5419cd06d952317beb622575ed9a0bcdf731cbf153979b61d9c17de70c64",
+        "block_number": 15448881,
+        "block_timestamp": "2026-11-29T15:18:31.000000Z",
+        "data": "0x00000000000000000000000074c9f2b00581f1b11aa7ff05aa9f608b7389de670000000000000000000000005d1c636ab61782beb04cc685922f0197758a81aa9b47df6e96aee5d2fa2a790e7ce90ac20a70ceb333d1b986c64808c70a13805b0000000000000000000000000000000000000000000000000000000000000000",
+        "decoded": {
+          "abi": {
+            "anonymous": false,
+            "inputs": [
+              {
+                "indexed": false,
+                "internalType": "address",
+                "name": "from",
+                "type": "address"
+              },
+              {
+                "indexed": false,
+                "internalType": "address",
+                "name": "to",
+                "type": "address"
+              },
+              {
+                "indexed": false,
+                "internalType": "bytes32",
+                "name": "guid",
+                "type": "bytes32"
+              },
+              {
+                "indexed": false,
+                "internalType": "uint16",
+                "name": "index",
+                "type": "uint16"
+              }
+            ],
+            "name": "ComposeDelivered",
+            "type": "event"
+          },
+          "method_call": "ComposeDelivered(address from, address to, bytes32 guid, uint16 index)",
+          "method_id": "0036c98e",
+          "parameters": [
+            {
+              "indexed": false,
+              "name": "from",
+              "type": "address",
+              "value": "0x74c9f2b00581F1B11AA7ff05aa9F608B7389De67"
+            },
+            {
+              "indexed": false,
+              "name": "to",
+              "type": "address",
+              "value": "0x5D1C636aB61782BEb04cC685922F0197758a81Aa"
+            },
+            {
+              "indexed": false,
+              "name": "guid",
+              "type": "bytes32",
+              "value": "0x9b47df6e96aee5d2fa2a790e7ce90ac20a70ceb333d1b986c64808c70a13805b"
+            },
+            {
+              "indexed": false,
+              "name": "index",
+              "type": "uint16",
+              "value": "0"
+            }
+          ]
+        },
+        "index": 6,
+        "smart_contract": {
+          "ens_domain_name": null,
+          "hash": "0x4208D6E27538189bB48E603D6123A94b8Abe0A0b",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": null,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "topics": [
+          "0x0036c98efcf9e6641dfbc9051f66f405253e8e0c2ab4a24dccda15595b7378c8",
+          null,
+          null,
+          null
+        ],
+        "transaction_hash": "0xee558d3cbcc5d362122fa018bbe0ac2ad864713f2dbbaa070d219d8eba2f4fb1"
+      }
+    ],
+    "next_page_params": null
+  }
+]
