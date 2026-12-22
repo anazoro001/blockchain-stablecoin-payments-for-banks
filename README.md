@@ -1,10 +1,10 @@
 # Which blockchains are best for stablecoin payments between banks?
 
-No single blockchain is best for stablecoin payments between banks; the choice depends on whether the bank needs a shared stablecoin, its own deposit token or a way to connect separate ledgers. Examples as of 19 December 2026 are [Qivalis's EURqi e-money token, in rollout on Ethereum](https://qivalis.eu/press/news/qivalis-begins-phased-rollout-of-its-euro-denominated-e-money-token), [JPMorgan's bank deposit token, announced for Base and Ethereum](https://www.jpmorgan.com/payments/newsroom/jpm-coin-live-on-ethereum), [Swift's ledger, which coordinates obligations between banks' own ledgers](https://www.about.hsbc.com.hk/news-and-media/hsbc-and-standard-chartered-execute-first-live-tokenised-deposit-transaction-on-swifts-blockchain) and [Rayls, which documents private EVM chains for institutions and a public chain for liquidity](https://www.rayls.com/what-is-rayls).
+For stablecoin payments between banks, the right blockchain depends on the settlement asset, who issues it and whether banks need a shared token or separate ledgers. Examples as of 19 December 2026 are [Qivalis's EURqi e-money token, in rollout on Ethereum](https://qivalis.eu/press/news/qivalis-begins-phased-rollout-of-its-euro-denominated-e-money-token), [JPMorgan's bank deposit token, announced for Base and Ethereum](https://www.jpmorgan.com/payments/newsroom/jpm-coin-live-on-ethereum), [Swift's ledger, which coordinates obligations between banks' own ledgers](https://www.about.hsbc.com.hk/news-and-media/hsbc-and-standard-chartered-execute-first-live-tokenised-deposit-transaction-on-swifts-blockchain) and [Rayls, which documents private EVM chains for institutions and a public chain for liquidity](https://www.rayls.com/what-is-rayls).
 
-My read-only Rayls mainnet study found matching USDC.e escrow transfers and USDr mint or burn events in all 40 transactions collected from the explorer for 24 Oct to 18 Dec 2026.
+In my read-only Rayls mainnet study, the 40 USDC.e escrow transfers selected from the explorer for 24 Oct to 18 Dec 2026 each matched a USDr mint or burn of the same amount in the same transaction. The [raw transaction logs](data/explorer_transaction_logs), [per-transaction results](data/usdr_event_matches.json) and [verification summary](data/usdr_event_summary.json) are included.
 
-*Author: Anazoro · Research 22 Oct – 19 Dec 2026 · Updated 19 December 2026 · Read-only research; block numbers and hashes recorded for December snapshots (see [Evidence](#4-what-i-checked-myself)) · This is research, not legal or financial advice.*
+*Author: Anazoro · Research 22 Oct – 19 Dec 2026 · Updated 22 December 2026 · Read-only research; block numbers and hashes recorded for December snapshots (see [Evidence](#4-what-i-checked-myself)) · This is research, not legal or financial advice.*
 
 ---
 
@@ -29,7 +29,7 @@ Evidence labels: `RPC` = I read it from a node at a recorded block. `EXPLORER` =
 2. Swift coordinated the first reported live interbank transaction. HSBC says the obligations from that transaction were recorded on HSBC's and Standard Chartered's own systems, and Swift's ledger matched and netted them before settlement through existing systems ([HSBC](https://www.about.hsbc.com.hk/news-and-media/hsbc-and-standard-chartered-execute-first-live-tokenised-deposit-transaction-on-swifts-blockchain)). `ISSUER`
 3. "Live" and "tokens outstanding" are different facts. JPMorgan announced JPM Coin on Ethereum on 19 Oct 2026. At my pinned reads on 18 Dec 2026, the Ethereum contract had zero supply and was paused, while the Base contract had 1,001,000.00 JPMD outstanding and was not paused. `RPC`
 4. A bank-consortium stablecoin exists on Ethereum, in a first phase. Qivalis says activity on the EURqi contract is limited to issuance and redemption between Qivalis and onboarded partners ([Qivalis](https://qivalis.eu/press/news/qivalis-begins-phased-rollout-of-its-euro-denominated-e-money-token)). At Ethereum block 26659527 the contract showed a total supply of 6,027.90 EURqi. `ISSUER` + `RPC`
-5. On Rayls, USDr supply and its escrow moved one-to-one. Between my October and December snapshots, USDr supply and the escrow's USDC.e balance each fell by exactly 1,134.066274. All 30 incoming USDC.e transfers had an equal USDr mint, and all 10 outgoing transfers had an equal USDr burn, in the same transaction. `EXPLORER`; one outflow also confirmed by an RPC receipt (`RPC`).
+5. On Rayls, USDr supply and its escrow moved one-to-one. Between my unpinned October reading and the pinned 18 Dec reading, USDr supply and the escrow's USDC.e balance each fell by exactly 1,134.066274. All 30 incoming USDC.e transfers had an equal USDr mint, and all 10 outgoing transfers had an equal USDr burn, in the same transaction. `EXPLORER`; one outflow also confirmed by an RPC receipt (`RPC`).
 
 ---
 
@@ -49,7 +49,7 @@ Status reviewed through 19 December 2026.
 | Model | Example | Where it runs | Status and dated observations | Evidence |
 |---|---|---|---|---|
 | Bank deposit token | JPMorgan JPM Coin (JPMD) | Base and Ethereum, restricted token | Announced on Base (Nov 2025) and Ethereum (19 Oct 2026) for institutional clients ([JPMorgan](https://www.jpmorgan.com/payments/newsroom/jpm-coin-live-on-ethereum)); Ethereum paused with zero supply at my 18 Dec snapshot | `ISSUER` + `RPC` (section 4.3) |
-| Bank deposit token | Citi Token Services | Private-permissioned blockchain | Live in seven markets ([Citi](https://www.citigroup.com/rcs/citigpa/storage/public/Japan/press-release/20260928_CT_in_Japan_and_UAE_E.pdf)) | `ISSUER` only |
+| Bank deposit token | Citi Token Services | Private-permissioned blockchain | Live in seven markets ([Citi](https://www.citigroup.com/global/news/press-release/2026/citi-token-services-expands-global-footprint-japan-united-arab-emirates)) | `ISSUER` only |
 | Bank-consortium stablecoin | Qivalis EURqi | Ethereum | Phased rollout from 8 Dec 2026; issuance and redemption between Qivalis and onboarded partners; owned by 37 banks across 15 countries ([Qivalis](https://qivalis.eu/press/news/qivalis-begins-phased-rollout-of-its-euro-denominated-e-money-token)) | `ISSUER` + `RPC` (section 4.2) |
 | Coordination ledger | Swift blockchain-based ledger | Swift's ledger, between banks' own systems | Ready for initial use 9 Jul 2026 with 17 banks preparing pilots ([Swift](https://www.swift.com/about-us/media-centre/press-releases/swifts-blockchain-ledger-ready-use-17-banks-set-pioneer-tokenised-cross-border-payments-trusted-global-infrastructure)); first live interbank transaction by HSBC and Standard Chartered announced Aug 2026 ([HSBC](https://www.about.hsbc.com.hk/news-and-media/hsbc-and-standard-chartered-execute-first-live-tokenised-deposit-transaction-on-swifts-blockchain), [Standard Chartered](https://www.sc.com/EN/press-release/standard-chartered-and-hsbc-execute-first-live-tokenised-deposit-transaction-on-swifts-blockchain-based-ledger)) | `ISSUER` only |
 | Stablecoin settlement pilot (card network) | Visa | Nine blockchains: Arc, Avalanche, Base, Canton, Ethereum, Polygon, Solana, Stellar, Tempo | $7 billion annualized run rate on 29 Apr 2026 ([Visa](https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-expands-stablecoin-settlement-adds-five-blockchains.html)) | `ISSUER` only |
@@ -73,7 +73,7 @@ Status reviewed through 19 December 2026.
 
 ## 4. What I checked myself
 
-All reads use read-only JSON-RPC (`eth_call`, `eth_getStorageAt`, `eth_getCode`, `eth_getBlockByNumber`, `eth_getTransactionReceipt`) or the public explorer API. I sent no transactions, connected no wallet and did not attempt a redemption. Scripts and raw outputs are in this repository (section 7).
+All reads use read-only JSON-RPC (`eth_call`, `eth_getStorageAt`, `eth_getCode`, `eth_getBlockByNumber`, `eth_getTransactionReceipt`) or the public explorer API. I sent no transactions, connected no wallet and did not attempt a redemption. Scripts and raw outputs are in this repository ([section 7](#7-how-to-reproduce)).
 
 ### 4.1 Rayls: the USDr escrow, October to December 2026
 
@@ -92,7 +92,7 @@ All reads use read-only JSON-RPC (`eth_call`, `eth_getStorageAt`, `eth_getCode`,
 - Block 16731238 was read at 19:16:58 UTC (hash `0x0acde2b0f1a6f388e6ef8d5bffe696172f223f67150a903b59489b244d69f98d`). A second read at block 16733454 (20:05:02 UTC, hash `0x53badbe7930261cf717d0ad60f10c696686da1b43dcf2e4c8c75406f21456cb7`) returned the same escrow balance and USDr supply. The corrected function calls confirmed circulating USDr, required backing and withdrawable surplus. Intermediate values between the two sampled blocks, about 48 minutes apart, were not checked.
 - The second snapshot's internal checks all held: the escrow's `circulatingUsdr()` equals `totalSupply()` of USDr, required backing equals supply truncated to six decimals, and the surplus equals balance minus required backing. These show the contract is consistent with itself. They do not show that the wider backing arrangement is complete.
 - My first December run reverted on two reads. I had used the wrong capitalization (`circulatingUSDr()` instead of `circulatingUsdr()`, `requiredUsdcEBacking()` instead of `requiredUsdceBacking()`). The explorer's Read as Proxy tab shows the correct names. The first run's output is kept unedited as [`data/usdr_snapshot_20261218T191705Z.json`](data/usdr_snapshot_20261218T191705Z.json); the corrected script and [pinned snapshot](data/usdr_snapshot_block_16733454.json) are in this repository.
-- The October readings came from the explorer's read interface and were not tied to a block, so the October-to-December comparison is between an unpinned and a pinned reading.
+- The October readings came from the explorer's read interface and were not tied to a block. The October figures are recorded here as my earlier observations, not as an independently reproducible October snapshot.
 
 #### What moved the balances
 
@@ -104,11 +104,23 @@ On 18 Dec 2026 at 19:50:31 UTC I retrieved 276 USDC.e transfer records involving
 | Outgoing | 10 | 2,581.246664 |
 | Net | n/a | −1,134.066274 |
 
-The net equals the change in both the escrow's USDC.e balance and USDr total supply between my two snapshots (exact integer arithmetic on the raw values). Both snapshots recorded a surplus of 990.961372 USDC.e. The ratio rose because supply was lower. This does not establish why the surplus exists. `EXPLORER`
+The net equals the change in both the escrow's USDC.e balance and USDr total supply between my two snapshots (exact integer arithmetic on the raw values). Both snapshots recorded a surplus of 990.961372 USDC.e. The ratio rose because supply was lower while the surplus stayed the same. This does not establish why the surplus exists. `EXPLORER`
 
-For each of the 40 transactions I then decoded the ERC-20 `Transfer` events from the API's logs (retrieved 18 Dec at 19:56:27 UTC) and compared amounts across the two tokens' decimals (6 and 18) using integers. All 30 incoming transfers had an equal USDr mint in the same transaction, and all 10 outgoing transfers had an equal USDr burn in the same transaction (0 mismatches, 0 errors). Minted 1,447.180390 less burned 2,581.246664 equals the −1,134.066274 change in USDr supply. `EXPLORER`
+For each of the 40 transactions I then decoded the ERC-20 `Transfer` events from the API's logs and compared amounts across the two tokens' decimals (6 and 18) using integers. The committed verification run was retrieved on 19 Dec 2026 at 16:04:58 UTC. All 30 incoming transfers had an equal USDr mint in the same transaction, and all 10 outgoing transfers had an equal USDr burn in the same transaction (0 mismatches, 0 errors). Minted 1,447.180390 less burned 2,581.246664 equals the −1,134.066274 change in USDr supply. `EXPLORER`
 
-Evidence: [flow summary](data/escrow_flow_summary.json), [incoming transfers](data/escrow_incoming.json), [outgoing transfers](data/escrow_outgoing.json) and [event verification output](evidence/usdr_event_verification.txt).
+The diagram shows the amounts in the selected transactions, not the entire history of the escrow.
+
+```mermaid
+flowchart LR
+    A["30 USDC.e inflows<br/>1,447.180390"] --> E["Rayls USDr escrow"]
+    E --> B["10 USDC.e outflows<br/>2,581.246664"]
+    A -. "Matching mint events" .-> M["USDr minted<br/>1,447.180390"]
+    B -. "Matching burn events" .-> N["USDr burned<br/>2,581.246664"]
+```
+
+Net change in escrow balance and USDr supply: −1,134.066274 each. The event matches are explorer-observed, with one outflow also confirmed by RPC.
+
+Evidence: [raw transfer history](data/escrow_usdce_transfers_raw.json), [flow summary](data/escrow_flow_summary.json), [incoming transfers](data/escrow_incoming.json), [outgoing transfers](data/escrow_outgoing.json), [40 raw transaction log files](data/explorer_transaction_logs), [per-transaction matches](data/usdr_event_matches.json), [verification summary](data/usdr_event_summary.json) and [console output](evidence/usdr_event_verification.txt).
 
 The ten outflows (UTC dates):
 
@@ -116,13 +128,13 @@ The ten outflows (UTC dates):
 |---|---:|---:|---|
 | 25 Oct | 298 | 298 | [view](https://explorer.rayls.com/tx/0x5a6021292d0ab731af901d0141dcb2f1d995d6b0607e346939e2f450e01eab5e) |
 | 25 Oct | 187 | 187 | [view](https://explorer.rayls.com/tx/0x74c3cadff64f2bb53830a8773bd099477f73f476aedee85cbd92f5dc6ce1d351) |
-| 27 Oct | 2.109733 | 2.109733 | [view](https://explorer.rayls.com/tx/0x5c615b939648c4fb049da6a192ee5c1b0a356a717425968f06066ab9ae2e5cc4) |
+| 26 Oct | 2.109733 | 2.109733 | [view](https://explorer.rayls.com/tx/0x5c615b939648c4fb049da6a192ee5c1b0a356a717425968f06066ab9ae2e5cc4) |
 | 5 Nov | 1 | 1 | [view](https://explorer.rayls.com/tx/0x512a7be0e31d8a587c9306884a52537300bf16df466127845ec6e5445a597d4e) |
 | 5 Nov | 0.2 | 0.2 | [view](https://explorer.rayls.com/tx/0x7d42e1574af7c6e43c7e49ada79b34cc7b19f615bcaecf808276fa172976e144) |
 | 13 Nov | 530 | 530 | [view](https://explorer.rayls.com/tx/0xabda9e7c617abd64d260acea1ae7f7b7b135ef090451abfb064f91bf2ee48c65) |
 | 21 Nov | 500 | 500 | [view](https://explorer.rayls.com/tx/0xbc47129b0316b100fd8e0eda88f0478556deed88959862d6160c3874874d7038) |
 | 7 Dec | 85.249559 | 85.249559 | [view](https://explorer.rayls.com/tx/0xfcf91f167ed52138d9899f1dba8fdc7e09814188032533ffdfd61aca4859342b) |
-| 13 Dec | 4.411561 | 4.411561 | [view](https://explorer.rayls.com/tx/0x126b67cc3a2875beb1d5a3e4c9a9b23260bfcc82bd702839dece41d44b25645f) |
+| 12 Dec | 4.411561 | 4.411561 | [view](https://explorer.rayls.com/tx/0x126b67cc3a2875beb1d5a3e4c9a9b23260bfcc82bd702839dece41d44b25645f) |
 | 16 Dec | 973.275811 | 973.275811 | [view](https://explorer.rayls.com/tx/0x128287382639b654f9ba12ce215a0005933e376d9fb9c3a8bf869def418311a1) |
 | Total | 2,581.246664 | 2,581.246664 | |
 
@@ -183,11 +195,11 @@ I separate what Rayls says from what I checked.
 
 ### What Rayls documents
 
-Rayls offers Rayls Sovereign, an institution-operated private EVM ledger; Rayls Private Networks, which connect institutions' ledgers; and a public EVM Layer 1, the Rayls Public Chain, whose gas token is USDr ([Rayls](https://www.rayls.com/what-is-rayls), [docs](https://docs.rayls.com/docs/public-chain-tokenomics)). The docs' [tokenised-deposit page](https://docs.rayls.com/docs/rayls-node-use-cases-tokenised-deposit), written for the Rayls Privacy Node, describes how an institution can mint a token on its own node, set transfer rules and use it locally or across a Private Network. In the [Private Networks documentation](https://docs.rayls.com/docs/rayls-private-networks), a shared Hyperledger Besu chain, the Private Network Hub, links the participating institutions' ledgers.
+According to its documentation, [Rayls](https://rayls.com/?utm_source=github&utm_medium=community&utm_campaign=the_rail) offers Rayls Sovereign, an institution-operated private EVM ledger; Rayls Private Networks, which connect institutions' ledgers; and a public EVM Layer 1, the Rayls Public Chain, whose gas token is USDr ([Rayls](https://www.rayls.com/what-is-rayls), [docs](https://docs.rayls.com/docs/public-chain-tokenomics)). The docs' [tokenised-deposit page](https://docs.rayls.com/docs/rayls-node-use-cases-tokenised-deposit) describes how an institution can mint a token on its own node, set transfer rules and use it locally or across a Private Network. In the [Private Networks documentation](https://docs.rayls.com/docs/rayls-private-networks), a shared Hyperledger Besu chain, the Private Network Hub, links the participating institutions' ledgers.
 
 ### What I checked
 
-Only the public-chain stablecoin mechanism: the USDr escrow, its flows and its mint-and-burn behaviour (section 4.1). On the evidence there, every flow I examined between 24 Oct and 18 Dec moved USDC.e and USDr in equal amounts in the same transaction.
+Only the public-chain stablecoin mechanism: the USDr escrow, its flows and its mint-and-burn behaviour (section 4.1). For all 40 selected transfers, the explorer logs showed an equal USDr mint or burn in the same transaction. One outgoing transfer was also checked by RPC receipt.
 
 ### How it compares
 
@@ -201,7 +213,7 @@ Rayls describes Enygma Public as keeping payments confidential while a designate
 
 ## 6. What this covers and what it does not
 
-This covers the on-chain state of the USDr escrow, the EURqi contract and the two JPMD contracts at the blocks above, and the sampled escrow flows between 24 Oct and 18 Dec 2026. It does not cover:
+This covers the on-chain state of the USDr escrow, the EURqi contract and the two JPMD contracts at the blocks above, and the selected escrow flows between 24 Oct and 18 Dec 2026. It does not establish a ranking of chains by settlement speed, cost or risk. It does not cover:
 
 - Which model any given bank should choose. That depends on its regulators, jurisdictions and existing systems, which this research does not see.
 - That any bank is using a given chain at scale. Token supply and contract state are not payment volume.
@@ -222,7 +234,7 @@ This covers the on-chain state of the USDr escrow, the EURqi contract and the tw
 ```text
 .
 ├── README.md
-├── .gitignore
+├── LICENSE
 ├── scripts/
 │   ├── usdr_snapshot_pinned.py     pinned read of the USDr escrow (balance, supply, backing, surplus)
 │   ├── usdr_explorer.py            explorer-API retrieval and window totals (30 in / 10 out)
@@ -231,14 +243,55 @@ This covers the on-chain state of the USDr escrow, the EURqi contract and the tw
 │   ├── usdr_upgrade_check.py       Upgraded-event and implementation-slot check
 │   ├── jpmd_snapshot.py            JPMD supply, pause state and implementation on Ethereum and Base
 │   └── eurqi_snapshot.py           EURqi read
-├── data/                           raw JSON and hash lists from each run (not edited)
-└── evidence/                       screenshots, receipts, saved explorer exports
+├── data/
+│   ├── explorer_transaction_logs/  40 transaction log JSON files
+│   ├── usdr_event_matches.json      per-transaction verification
+│   ├── usdr_event_summary.json      counts of flow, mint and burn matches
+│   └── ...                          snapshots, raw transfers and hash lists
+└── evidence/                       RPC receipts and saved console outputs
 ```
 
 1. `pip install requests pycryptodome`
 2. Set the RPC URLs at the top of each script. Do not commit RPC URLs that contain API keys.
 3. From the repository root, run `python scripts/usdr_snapshot_pinned.py`, `python scripts/usdr_explorer.py`, `python scripts/usdr_verify_events.py`, `python scripts/usdr_upgrade_check.py`, `python scripts/eurqi_snapshot.py` and `python scripts/jpmd_snapshot.py`. Check the scripts for their output paths and any input-file requirements. New snapshots will refer to current blocks unless configured otherwise. Use a separate working copy for reruns to preserve the original evidence.
 4. To attempt the historical RPC scan, run `python scripts/usdr_flows.py logs 13185988 16733454`. The explorer results are the source for the 40-transaction sample. For the December 16 receipt, run `python scripts/usdr_flows.py receipts data/hashes_dec16.txt`.
+
+### Evidence to inspect before rerunning
+
+| Check | Script | Saved evidence |
+|---|---|---|
+| USDr escrow snapshots | [usdr_snapshot_pinned.py](scripts/usdr_snapshot_pinned.py) | [First December read](data/usdr_snapshot_20261218T191705Z.json), [pinned read](data/usdr_snapshot_block_16733454.json) |
+| USDC.e transfer flow totals | [usdr_explorer.py](scripts/usdr_explorer.py) | [Raw transfers](data/escrow_usdce_transfers_raw.json), [flow summary](data/escrow_flow_summary.json) |
+| Matching USDr mint and burn events | [usdr_verify_events.py](scripts/usdr_verify_events.py) | [Raw logs](data/explorer_transaction_logs), [transaction matches](data/usdr_event_matches.json), [summary](data/usdr_event_summary.json), [console output](evidence/usdr_event_verification.txt) |
+| RPC cross-check for 16 Dec and historical coverage | [usdr_flows.py](scripts/usdr_flows.py) | [Receipt](evidence/dec16_receipt.txt), [historical check](evidence/historical_rpc_limitation.txt), [16 Dec hash](data/hashes_dec16.txt) |
+| Proxy implementation history | [usdr_upgrade_check.py](scripts/usdr_upgrade_check.py) | [Raw escrow logs](data/escrow_contract_logs_raw.json), [upgrade summary](data/escrow_upgrade_summary.json) |
+| EURqi contract | [eurqi_snapshot.py](scripts/eurqi_snapshot.py) | [Ethereum snapshot](data/eurqi_snapshot_block_26659527.json) |
+| JPMD contracts | [jpmd_snapshot.py](scripts/jpmd_snapshot.py) | [Ethereum snapshot](data/jpmd_ethereum_block_26659551.json), [Base snapshot](data/jpmd_base_block_72172265.json) |
+
+To check the arithmetic without making any network requests, run the following from the repository root:
+
+```python
+import json
+from pathlib import Path
+
+data = Path("data")
+flow = json.loads((data / "escrow_flow_summary.json").read_text(encoding="utf-8-sig"))
+events = json.loads((data / "usdr_event_summary.json").read_text(encoding="utf-8-sig"))
+snap = json.loads((data / "usdr_snapshot_block_16733454.json").read_text(encoding="utf-8-sig"))
+
+net = int(flow["incoming_raw"]) - int(flow["outgoing_raw"])
+assert net == int(flow["net_raw"]) == -1134066274
+assert net == int(snap["usdce_balance_raw"]) - 26027421634
+assert net * 10**12 == int(snap["usdr_supply_raw"]) - 25036460262933504401529
+assert events["unique_transactions"] == events["flow_matches"] == 40
+assert events["mint_matches"] == flow["incoming_count"] == 30
+assert events["burn_matches"] == flow["outgoing_count"] == 10
+assert events["mint_mismatches"] == events["burn_mismatches"] == events["errors"] == 0
+assert len(list((data / "explorer_transaction_logs").glob("0x*.json"))) == 40
+print("Saved summary, snapshot and file-count checks passed.")
+```
+
+This checks arithmetic and agreement between the saved summaries and the archived file count. It does not independently decode the event logs. Use the raw logs and event verification script to inspect the individual matches.
 
 Escrow function selectors are computed from the names `circulatingUsdr()`, `requiredUsdceBacking()` and `withdrawableSurplus()`. Some public RPCs reject historical `eth_getLogs` or return pruned-state errors; an unavailable result must not be read as zero activity.
 
@@ -249,7 +302,7 @@ Escrow function selectors are computed from the names `circulatingUsdr()`, `requ
 ### Issuer and bank publications
 
 1. J.P. Morgan, "JPM Coin goes live on Ethereum", 19 Oct 2026: https://www.jpmorgan.com/payments/newsroom/jpm-coin-live-on-ethereum
-2. Citi, Citi Token Services expansion, 28 Sep 2026: https://www.citigroup.com/rcs/citigpa/storage/public/Japan/press-release/20260928_CT_in_Japan_and_UAE_E.pdf
+2. Citi, Citi Token Services expansion, 28 Sep 2026: https://www.citigroup.com/global/news/press-release/2026/citi-token-services-expands-global-footprint-japan-united-arab-emirates
 3. Swift, blockchain ledger ready for use, July 2026: https://www.swift.com/about-us/media-centre/press-releases/swifts-blockchain-ledger-ready-use-17-banks-set-pioneer-tokenised-cross-border-payments-trusted-global-infrastructure
 4. HSBC, "HSBC and Standard Chartered execute first live tokenised deposit transaction on Swift's blockchain-based ledger", Aug 2026: https://www.about.hsbc.com.hk/news-and-media/hsbc-and-standard-chartered-execute-first-live-tokenised-deposit-transaction-on-swifts-blockchain
 5. Standard Chartered, same transaction: https://www.sc.com/EN/press-release/standard-chartered-and-hsbc-execute-first-live-tokenised-deposit-transaction-on-swifts-blockchain-based-ledger
@@ -261,7 +314,7 @@ Escrow function selectors are computed from the names `circulatingUsdr()`, `requ
 ### Rayls
 
 10. Rayls docs, Public Chain Tokenomics: https://docs.rayls.com/docs/public-chain-tokenomics
-11. Rayls docs, Tokenised deposits on the Rayls Privacy Node: https://docs.rayls.com/docs/rayls-node-use-cases-tokenised-deposit
+11. Rayls docs, Tokenised deposits and stablecoins on Rayls Sovereign: https://docs.rayls.com/docs/rayls-node-use-cases-tokenised-deposit
 12. Rayls, "What is Rayls?": https://www.rayls.com/what-is-rayls
 13. Rayls docs, Private Networks: https://docs.rayls.com/docs/rayls-private-networks
 14. Rayls docs, Enygma Public: https://docs.rayls.com/docs/enygma-public
