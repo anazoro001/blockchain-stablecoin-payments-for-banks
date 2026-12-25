@@ -4,7 +4,7 @@ For stablecoin payments between banks, the right blockchain depends on the settl
 
 In my read-only Rayls mainnet study, the 40 USDC.e escrow transfers selected from the explorer for 24 Oct to 18 Dec 2026 each matched a USDr mint or burn of the same amount in the same transaction. The [raw transaction logs](data/explorer_transaction_logs), [per-transaction results](data/usdr_event_matches.json) and [verification summary](data/usdr_event_summary.json) are included.
 
-*Author: Anazoro · Research 22 Oct – 19 Dec 2026 · Updated 22 December 2026 · Read-only research; block numbers and hashes recorded for December snapshots (see [Evidence](#4-what-i-checked-myself)) · This is research, not legal or financial advice.*
+*Author: Anazoro · Research 22 Oct – 19 Dec 2026 · Updated 22 December 2026 · Read-only research; block numbers and hashes recorded for December snapshots (see [Evidence](#4-what-i-checked-myself)) I wrote this for The Rail, the Rayls community program, where members earn points for their work· This is research, not legal or financial advice.*
 
 ---
 
