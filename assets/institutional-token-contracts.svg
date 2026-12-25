@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1060" width="1600" height="1060" role="img" aria-labelledby="v4-t v4-d">
+  <title id="v4-t">Institutional token contract observations</title>
+  <desc id="v4-d">Direct read-only RPC contract observations on 18 December 2026 comparing JPMorgan JPMD on Ethereum (block 26,659,551: 0 supply, paused true, EIP-1967 proxy populated), JPMorgan JPMD on Base (block 72,172,265: 1,001,000.00 JPMD supply, paused false, EIP-1967 proxy populated), and Qivalis EURqi on Ethereum (block 26,659,527: 6,027.90 EURqi supply, paused false, EIP-1967 proxy populated). Token supply does not represent payment volume, adoption, or assets under management.</desc>
+
+  
+  <rect width="1600" height="1060" fill="#111111" />
+
+  
+  <text x="60" y="74" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">Institutional token contract observations</text>
+
+  
+  <g transform="translate(1350,38) scale(0.2707)" fill="#ECFB3E">
+    <path d="m174.87,40.64C174.87,5.6,80.88,3.28,49.24,3.28h-.48c-.21,0-.38.17-.38.38,0,.19.14.35.33.37.39.04,1.01.12,1.4.16,18.58,2.38,67.36,15.72,79.63,48.41-33.06,6.75-87.85,6.79-109.03,6.79h0c-9.86,0-17.85,8-17.85,17.86s7.99,17.85,17.85,17.86h0s0,0,0,0c0,0,0,0,0,0,45.35,0,83.35-5.98,110.27-15.59-7.01,23.82-38.14,45.11-110.28,45.11-9.86,0-17.85,8-17.85,17.86s7.99,17.85,17.85,17.86c82.46,0,130.57-38.35,130.57-84.89-.05-1.62-.18-3.22-.36-4.79,15.43-8.65,23.95-18.99,23.95-30Zm-31.49,8.31c-13.25-22.04-41.61-37.26-73.62-42.99-.17-.03-.13-.28.04-.26,56.62,5.76,86.41,20.51,86.41,32.08,0,4.65-4.88,8.3-12.83,11.17Z" />
+    <path d="m389.87,142.25c6.27,0,11.67-1.53,16.22-4.59,4.55-3.05,8.13-7.05,10.74-11.97,2.61-4.92,3.91-10.29,3.91-16.11v-.67h-26.62c-4.18,0-8.17.53-11.97,1.57-3.8,1.05-6.86,2.8-9.17,5.26-2.31,2.46-3.47,5.86-3.47,10.18,0,5.67,2.02,9.81,6.04,12.42,4.03,2.61,8.8,3.91,14.32,3.91Zm-5.59,19.47c-7.01,0-13.5-1.31-19.46-3.92-5.97-2.61-10.74-6.45-14.32-11.52-3.58-5.07-5.37-11.19-5.37-18.34,0-8.36,2.12-15.13,6.38-20.36,4.25-5.22,9.99-9.02,17.23-11.41,7.23-2.39,15.18-3.58,23.83-3.58h28.19c0-6.41-1.05-11.59-3.13-15.55-2.09-3.95-4.96-6.89-8.61-8.83-3.66-1.93-7.87-2.91-12.64-2.91-6.12,0-11.52,1.45-16.22,4.36-4.7,2.91-7.64,7.57-8.84,13.98h-23.94c.75-8.06,3.47-14.91,8.16-20.58,4.7-5.66,10.66-10.03,17.9-13.09,7.23-3.05,14.95-4.59,23.16-4.59,10.89,0,19.83,1.98,26.85,5.93,7.01,3.95,12.31,9.43,15.89,16.45,3.58,7.01,5.37,15.06,5.37,24.16v33.78c.15,4.32,1.08,7.5,2.8,9.51,1.71,2.01,4.73,3.17,9.06,3.47v20.36c-5.97,0-11.11-.67-15.44-2.02-4.33-1.34-7.95-3.36-10.85-6.04-2.91-2.68-5.18-6.26-6.82-10.74-3.58,6.12-8.8,11.23-15.66,15.32-6.86,4.11-14.7,6.15-23.5,6.15Z" />
+    <polygon points="467.06 208.25 491.45 154.11 445.13 48.07 471.54 48.07 503.98 129.06 538.21 48.07 563.04 48.07 492.12 208.26 467.06 208.26 467.06 208.25" />
+    <rect x="571.61" y="2.74" width="23.72" height="156.29" />
+    <path d="m655.73,161.72c-8.5,0-16.33-1.53-23.49-4.59-7.16-3.05-12.98-7.41-17.45-13.09-4.48-5.66-7.09-12.3-7.83-19.91h23.94c1.04,5.37,3.8,9.77,8.28,13.2,4.47,3.43,9.99,5.14,16.55,5.14,6.12,0,11-1.3,14.66-3.91,3.65-2.61,5.48-6.08,5.48-10.4,0-3.72-1.2-6.64-3.58-8.73-2.39-2.09-5.52-3.69-9.4-4.81-3.88-1.12-8.05-2.19-12.53-3.24-6.86-1.49-13.31-3.43-19.35-5.82-6.04-2.39-10.93-5.7-14.65-9.96-3.73-4.25-5.6-9.8-5.6-16.67s1.87-13.01,5.6-18.01c3.72-5,8.8-8.84,15.22-11.52,6.41-2.68,13.64-4.03,21.7-4.03,12.08,0,22.15,3.06,30.2,9.17,8.06,6.12,12.53,14.92,13.43,26.4h-22.82c-.59-5.21-2.8-9.25-6.6-12.08s-8.77-4.25-14.88-4.25c-5.37,0-9.77,1.08-13.2,3.24-3.43,2.16-5.15,5.48-5.15,9.96,0,2.99,1.19,5.45,3.58,7.38,2.39,1.94,5.48,3.58,9.28,4.92,3.8,1.34,7.8,2.46,11.97,3.35,7.6,1.79,14.39,3.88,20.36,6.26,5.96,2.39,10.74,5.7,14.32,9.96,3.58,4.25,5.36,10.18,5.36,17.78.15,7.01-1.68,13.09-5.48,18.24-3.81,5.14-8.99,9.1-15.55,11.86-6.56,2.76-14.02,4.14-22.37,4.14v.02Z" />
+    <path d="m256.29,71.28h26.12c7.44,0,13.29-.97,17.53-2.9,4.24-1.93,7.25-4.72,9.04-8.37,1.79-3.65,2.68-7.93,2.68-12.84,0-5.21-.89-9.64-2.68-13.28-1.79-3.65-4.8-6.4-9.04-8.26-4.24-1.86-10.09-2.79-17.53-2.79h-26.12v48.45Zm-23.66,87.75V2.74h50.24c11.02,0,20.43,1.68,28.24,5.02,7.82,3.35,13.88,8.31,18.2,14.85,4.32,6.55,6.48,14.73,6.48,24.56,0,11.61-3.05,20.65-9.15,27.13-6.11,6.48-14.44,10.82-25,13.06l44.21,71.67h-28.58l-39.3-67.43h-21.66v67.43h-23.66Z" />
+  </g>
+
+  <text x="60" y="112" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#A9ADB8">Direct read-only RPC contract snapshots for JPMorgan JPMD (Ethereum, Base) and Qivalis EURqi (Ethereum) on 18 Dec 2026.</text>
+  <text x="60" y="146" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#B49AFF">All contract reads pinned to recorded blocks (RPC) · "Live" announcements vs. point-in-time on-chain state</text>
+
+  
+  <rect x="60" y="176" width="476" height="624" rx="16" fill="#1a1a1c" stroke="#34343a" stroke-width="1.5" />
+
+  
+  <circle cx="110" cy="226" r="24" fill="#222226" stroke="#34343a" stroke-width="1.8" />
+  <g transform="translate(96.5,212.5) scale(1.125)">
+    <path fill="#FFFFFF" d="M12 3v6.652l5.625 2.516zm0 0-5.625 9.166L12 9.652zm0 13.478V21l5.625-7.785zM12 21v-4.522l-5.625-3.263z" />
+    <path fill="#FFFFFF" d="m12 15.43 5.625-3.263L12 9.652zm-5.625-3.263L12 15.43V9.652z" />
+  </g>
+  <text x="148" y="220" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">JPMD · Ethereum</text>
+  <text x="148" y="246" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#A9ADB8">JPMorgan JPM Coin · Bank deposit token</text>
+
+  
+  <rect x="86" y="274" width="424" height="126" rx="12" fill="#222226" stroke="#34343a" stroke-width="1.5" />
+  <text x="108" y="302" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#A9ADB8" letter-spacing="1">OBSERVED TOTAL SUPPLY</text>
+  <text x="108" y="346" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="34" font-weight="700" fill="#A9ADB8">0 JPMD</text>
+  <rect x="108" y="360" width="160" height="28" rx="14" fill="#FF8A80" fill-opacity="0.14" stroke="#FF8A80" stroke-width="1.5" />
+  <text x="188" y="379" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="14" font-weight="700" fill="#FF8A80" text-anchor="middle">paused(): Yes</text>
+  <text x="284" y="379" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#A9ADB8">decimals() = 2</text>
+
+  
+  <text x="88" y="432" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B49AFF" letter-spacing="1">CONTRACT ADDRESS</text>
+  <text x="88" y="456" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="15" fill="#FFFFFF">0xb2906cCED1b2...bDBd73A3</text>
+  <line x1="88" y1="472" x2="510" y2="472" stroke="#2c2c32" stroke-width="1" />
+
+  <text x="88" y="500" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B49AFF" letter-spacing="1">EIP-1967 PROXY IMPLEMENTATION SLOT</text>
+  <rect x="88" y="512" width="118" height="26" rx="13" fill="#8CF78B" fill-opacity="0.14" stroke="#8CF78B" stroke-width="1.2" />
+  <text x="147" y="530" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#8CF78B" text-anchor="middle">Populated</text>
+  <text x="218" y="530" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="14" fill="#A9ADB8">0x390eae68...3142583f</text>
+  <line x1="88" y1="552" x2="510" y2="552" stroke="#2c2c32" stroke-width="1" />
+
+  <text x="88" y="580" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B49AFF" letter-spacing="1">SNAPSHOT BLOCK &amp; TIMESTAMP (RPC)</text>
+  <text x="88" y="604" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="15" font-weight="600" fill="#FFFFFF">Block 26,659,551 · 18 Dec 2026</text>
+  <text x="88" y="626" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="13" fill="#A9ADB8">20:13:35 UTC · hash 0x74430870...21addd</text>
+  <line x1="88" y1="644" x2="510" y2="644" stroke="#2c2c32" stroke-width="1" />
+
+  <text x="88" y="672" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B49AFF" letter-spacing="1">DEPLOYMENT CONTEXT &amp; OBSERVATION</text>
+  <text x="88" y="698" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#FFFFFF">Announced live on Ethereum 19 Oct 2026.</text>
+  <text x="88" y="722" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#A9ADB8">At this pinned block, contract was paused with</text>
+  <text x="88" y="744" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#A9ADB8">zero supply. Reason for pause not determined.</text>
+  <text x="88" y="776" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#8CF78B">Evidence: RPC + ISSUER</text>
+
+  
+  <rect x="562" y="176" width="476" height="624" rx="16" fill="#1a1a1c" stroke="#34343a" stroke-width="1.5" />
+
+  
+  <circle cx="612" cy="226" r="24" fill="#222226" stroke="#34343a" stroke-width="1.8" />
+  <g transform="translate(598.5,212.5) scale(1.125)">
+    <path fill="#FFFFFF" d="M3 4.706c0-.585 0-.877.11-1.101.106-.215.28-.39.496-.495C3.83 3 4.122 3 4.706 3h14.588c.585 0 .876 0 1.101.11.215.105.389.28.494.495.111.225.111.517.111 1.101v14.588c0 .585 0 .876-.11 1.101-.106.215-.28.389-.495.494-.225.111-.517.111-1.101.111H4.706c-.585 0-.876 0-1.101-.11a1.08 1.08 0 0 1-.494-.495C3 20.17 3 19.878 3 19.294z" />
+  </g>
+  <text x="650" y="220" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">JPMD · Base</text>
+  <text x="650" y="246" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#A9ADB8">JPMorgan JPM Coin · Bank deposit token</text>
+
+  
+  <rect x="588" y="274" width="424" height="126" rx="12" fill="#222226" stroke="#34343a" stroke-width="1.5" />
+  <text x="610" y="302" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#A9ADB8" letter-spacing="1">OBSERVED TOTAL SUPPLY</text>
+  <text x="610" y="346" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="30" font-weight="700" fill="#8CF78B">1,001,000.00 JPMD</text>
+  <rect x="610" y="360" width="152" height="28" rx="14" fill="#8CF78B" fill-opacity="0.14" stroke="#8CF78B" stroke-width="1.5" />
+  <text x="686" y="379" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="14" font-weight="700" fill="#8CF78B" text-anchor="middle">paused(): No</text>
+  <text x="778" y="379" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#A9ADB8">raw 100,100,000 (2 dec)</text>
+
+  
+  <text x="590" y="432" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B49AFF" letter-spacing="1">CONTRACT ADDRESS</text>
+  <text x="590" y="456" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="15" fill="#FFFFFF">0x7e0AEdc93d9f...52416B82</text>
+  <line x1="590" y1="472" x2="1012" y2="472" stroke="#2c2c32" stroke-width="1" />
+
+  <text x="590" y="500" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B49AFF" letter-spacing="1">EIP-1967 PROXY IMPLEMENTATION SLOT</text>
+  <rect x="590" y="512" width="118" height="26" rx="13" fill="#8CF78B" fill-opacity="0.14" stroke="#8CF78B" stroke-width="1.2" />
+  <text x="649" y="530" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#8CF78B" text-anchor="middle">Populated</text>
+  <text x="720" y="530" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="14" fill="#A9ADB8">0x62024470...6d1c5ae2</text>
+  <line x1="590" y1="552" x2="1012" y2="552" stroke="#2c2c32" stroke-width="1" />
+
+  <text x="590" y="580" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B49AFF" letter-spacing="1">SNAPSHOT BLOCK &amp; TIMESTAMP (RPC)</text>
+  <text x="590" y="604" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="15" font-weight="600" fill="#FFFFFF">Block 72,172,265 · 18 Dec 2026</text>
+  <text x="590" y="626" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="13" fill="#A9ADB8">20:13:48 UTC · hash 0xe9acc1a2...01142ac</text>
+  <line x1="590" y1="644" x2="1012" y2="644" stroke="#2c2c32" stroke-width="1" />
+
+  <text x="590" y="672" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B49AFF" letter-spacing="1">DEPLOYMENT CONTEXT &amp; OBSERVATION</text>
+  <text x="590" y="698" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#FFFFFF">Announced on Base Nov 2025 for clients.</text>
+  <text x="590" y="722" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#A9ADB8">Active and unpaused with outstanding supply</text>
+  <text x="590" y="744" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#A9ADB8">at this block. Transfer history not refreshed.</text>
+  <text x="590" y="776" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#8CF78B">Evidence: RPC + ISSUER</text>
+
+  
+  <rect x="1064" y="176" width="476" height="624" rx="16" fill="#1a1a1c" stroke="#34343a" stroke-width="1.5" />
+
+  
+  <circle cx="1114" cy="226" r="24" fill="#222226" stroke="#34343a" stroke-width="1.8" />
+  <g transform="translate(1100.5,212.5) scale(1.125)">
+    <path fill="#FFFFFF" d="M12 3v6.652l5.625 2.516zm0 0-5.625 9.166L12 9.652zm0 13.478V21l5.625-7.785zM12 21v-4.522l-5.625-3.263z" />
+    <path fill="#FFFFFF" d="m12 15.43 5.625-3.263L12 9.652zm-5.625-3.263L12 15.43V9.652z" />
+  </g>
+  <text x="1152" y="220" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">EURqi · Ethereum</text>
+  <text x="1152" y="246" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#A9ADB8">Qivalis (qivalis EUR) · Consortium EMT</text>
+
+  
+  <rect x="1090" y="274" width="424" height="126" rx="12" fill="#222226" stroke="#34343a" stroke-width="1.5" />
+  <text x="1112" y="302" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#A9ADB8" letter-spacing="1">OBSERVED TOTAL SUPPLY</text>
+  <text x="1112" y="346" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="32" font-weight="700" fill="#ECFB3E">6,027.90 EURqi</text>
+  <rect x="1112" y="360" width="152" height="28" rx="14" fill="#8CF78B" fill-opacity="0.14" stroke="#8CF78B" stroke-width="1.5" />
+  <text x="1188" y="379" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="14" font-weight="700" fill="#8CF78B" text-anchor="middle">paused(): No</text>
+  <text x="1280" y="379" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#A9ADB8">decimals() = 6</text>
+
+  
+  <text x="1092" y="432" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B49AFF" letter-spacing="1">CONTRACT ADDRESS</text>
+  <text x="1092" y="456" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="15" fill="#FFFFFF">0x19623909EaC8...23B15C36</text>
+  <line x1="1092" y1="472" x2="1514" y2="472" stroke="#2c2c32" stroke-width="1" />
+
+  <text x="1092" y="500" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B49AFF" letter-spacing="1">EIP-1967 PROXY IMPLEMENTATION SLOT</text>
+  <rect x="1092" y="512" width="118" height="26" rx="13" fill="#8CF78B" fill-opacity="0.14" stroke="#8CF78B" stroke-width="1.2" />
+  <text x="1151" y="530" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#8CF78B" text-anchor="middle">Populated</text>
+  <text x="1222" y="530" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="14" fill="#A9ADB8">0x14ab1619...b44277fe</text>
+  <line x1="1092" y1="552" x2="1514" y2="552" stroke="#2c2c32" stroke-width="1" />
+
+  <text x="1092" y="580" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B49AFF" letter-spacing="1">SNAPSHOT BLOCK &amp; TIMESTAMP (RPC)</text>
+  <text x="1092" y="604" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="15" font-weight="600" fill="#FFFFFF">Block 26,659,527 · 18 Dec 2026</text>
+  <text x="1092" y="626" font-family="&quot;JetBrains Mono&quot;, &quot;SFMono-Regular&quot;, Consolas, monospace" font-size="13" fill="#A9ADB8">Time &amp; hash in archived JSON snapshot</text>
+  <line x1="1092" y1="644" x2="1514" y2="644" stroke="#2c2c32" stroke-width="1" />
+
+  <text x="1092" y="672" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#B49AFF" letter-spacing="1">DEPLOYMENT CONTEXT &amp; OBSERVATION</text>
+  <text x="1092" y="698" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#FFFFFF">Phased rollout from 8 Dec 2026 (37 banks).</text>
+  <text x="1092" y="722" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#A9ADB8">Issuance &amp; redemption with onboarded partners</text>
+  <text x="1092" y="744" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#A9ADB8">only. Underlying reserve assets not verified.</text>
+  <text x="1092" y="776" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#8CF78B">Evidence: RPC + ISSUER</text>
+
+  
+  <rect x="60" y="822" width="1480" height="136" rx="16" fill="#1a1a1c" stroke="#34343a" stroke-width="1.5" />
+
+  
+  <text x="88" y="852" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#B49AFF" letter-spacing="1.2">VERIFICATION METHODOLOGY (READ-ONLY RPC)</text>
+  <text x="88" y="880" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#FFFFFF">Direct JSON-RPC calls: eth_call (totalSupply, decimals, paused),</text>
+  <text x="88" y="904" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#A9ADB8">eth_getStorageAt (EIP-1967 implementation slot) &amp; eth_getBlockByNumber.</text>
+  <text x="88" y="928" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#A9ADB8">Zero transactions sent · Scripts: jpmd_snapshot.py &amp; eurqi_snapshot.py.</text>
+
+  
+  <line x1="796" y1="842" x2="796" y2="938" stroke="#34343a" stroke-width="1.5" />
+
+  
+  <text x="822" y="852" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ECFB3E" letter-spacing="1.2">INTERPRETATION BOUNDARIES</text>
+  <text x="822" y="880" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Token supply ≠ payment volume, adoption, AUM, or bank activity.</text>
+  <text x="822" y="904" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#A9ADB8">Transfers between holders leave total supply unchanged; each column is a</text>
+  <text x="822" y="928" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#A9ADB8">point-in-time snapshot only. Reserves, holders &amp; legal rights were not verified.</text>
+
+  
+  <line x1="60" y1="982" x2="1540" y2="982" stroke="#34343a" stroke-width="1.5" />
+  <text x="60" y="1012" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#A9ADB8">Sources: J.P. Morgan JPM Coin page, Etherscan &amp; BaseScan; Qivalis smart contract list &amp; press release (8 Dec 2026); pinned RPC reads (18 Dec 2026).</text>
+  <text x="60" y="1038" font-family="Inter, &quot;Segoe UI&quot;, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#A9ADB8">Archived snapshots: data/jpmd_ethereum_block_26659551.json, data/jpmd_base_block_72172265.json, data/eurqi_snapshot_block_26659527.json.</text>
+</svg>
