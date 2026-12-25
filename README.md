@@ -55,6 +55,11 @@ Status reviewed through 19 December 2026.
 | Stablecoin settlement pilot (card network) | Visa | Nine blockchains: Arc, Avalanche, Base, Canton, Ethereum, Polygon, Solana, Stellar, Tempo | $7 billion annualized run rate on 29 Apr 2026 ([Visa](https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-expands-stablecoin-settlement-adds-five-blockchains.html)) | `ISSUER` only |
 | Private ledger per institution + public chain | Rayls (Sovereign, Private Network, Public Chain) | Institution-run EVM ledgers; public EVM Layer 1 with USDr gas | Public Chain documented with USDr as gas token ([Rayls docs](https://docs.rayls.com/docs/public-chain-tokenomics)) | `ISSUER` + `RPC` + `EXPLORER` (section 4.1) |
 
+
+
+![Institutional stablecoin and deposit-token payment models comparing infrastructure, access, compliance and evidence status](assets/institutional-payment-models.svg)
+
+
 ### How to read the table
 
 - The models are not substitutes. Swift coordinates obligations, JPMD is a commercial-bank deposit liability, and EURqi is a shared e-money token.
@@ -89,6 +94,10 @@ All reads use read-only JSON-RPC (`eth_call`, `eth_getStorageAt`, `eth_getCode`,
 | Withdrawable surplus (`withdrawableSurplus()`) | 990.961372 | 990.961372 |
 | USDC.e held ÷ USDr supply | 103.9581% | 104.1459% |
 
+
+![USDr backing and supply comparison showing October and December snapshots, backing ratios and reconciliation results](assets/usdr-backing-analysis.svg)
+
+
 - Block 16731238 was read at 19:16:58 UTC (hash `0x0acde2b0f1a6f388e6ef8d5bffe696172f223f67150a903b59489b244d69f98d`). A second read at block 16733454 (20:05:02 UTC, hash `0x53badbe7930261cf717d0ad60f10c696686da1b43dcf2e4c8c75406f21456cb7`) returned the same escrow balance and USDr supply. The corrected function calls confirmed circulating USDr, required backing and withdrawable surplus. Intermediate values between the two sampled blocks, about 48 minutes apart, were not checked.
 - The second snapshot's internal checks all held: the escrow's `circulatingUsdr()` equals `totalSupply()` of USDr, required backing equals supply truncated to six decimals, and the surplus equals balance minus required backing. These show the contract is consistent with itself. They do not show that the wider backing arrangement is complete.
 - My first December run reverted on two reads. I had used the wrong capitalization (`circulatingUSDr()` instead of `circulatingUsdr()`, `requiredUsdcEBacking()` instead of `requiredUsdceBacking()`). The explorer's Read as Proxy tab shows the correct names. The first run's output is kept unedited as [`data/usdr_snapshot_20261218T191705Z.json`](data/usdr_snapshot_20261218T191705Z.json); the corrected script and [pinned snapshot](data/usdr_snapshot_block_16733454.json) are in this repository.
@@ -108,15 +117,9 @@ The net equals the change in both the escrow's USDC.e balance and USDr total sup
 
 For each of the 40 transactions I then decoded the ERC-20 `Transfer` events from the API's logs and compared amounts across the two tokens' decimals (6 and 18) using integers. The committed verification run was retrieved on 19 Dec 2026 at 16:04:58 UTC. All 30 incoming transfers had an equal USDr mint in the same transaction, and all 10 outgoing transfers had an equal USDr burn in the same transaction (0 mismatches, 0 errors). Minted 1,447.180390 less burned 2,581.246664 equals the −1,134.066274 change in USDr supply. `EXPLORER`
 
-The diagram shows the amounts in the selected transactions, not the entire history of the escrow.
 
-```mermaid
-flowchart LR
-    A["30 USDC.e inflows<br/>1,447.180390"] --> E["Rayls USDr escrow"]
-    E --> B["10 USDC.e outflows<br/>2,581.246664"]
-    A -. "Matching mint events" .-> M["USDr minted<br/>1,447.180390"]
-    B -. "Matching burn events" .-> N["USDr burned<br/>2,581.246664"]
-```
+![USDr escrow transaction reconciliation showing 40 selected transactions, matching mint and burn events, exact reconciliation and RPC verification limitations](assets/usdr-escrow-reconciliation.svg)
+
 
 Net change in escrow balance and USDr supply: −1,134.066274 each. The event matches are explorer-observed, with one outflow also confirmed by RPC.
 
@@ -186,6 +189,8 @@ This section reports my 18 Dec 2026 reads of the Ethereum and Base JPMD contract
 | Implementation (EIP-1967 slot) | `0x390eae68465090e8a1e4b202b5ccb6ae3142583f` | `0x620244706ba6c771ec417662a0bfb6fe6d1c5ae2` |
 
 See the saved snapshots for [Ethereum](data/jpmd_ethereum_block_26659551.json) and [Base](data/jpmd_base_block_72172265.json). At these blocks, the Ethereum contract was paused with zero supply, while Base had 1,001,000.00 JPMD outstanding. Supply does not measure payment volume; transfers between holders can leave it unchanged. I did not refresh transfer history or determine why the Ethereum contract was paused at that block.
+
+![Institutional token contract observations comparing JPMD on Ethereum and Base with EURqi on Ethereum using pinned RPC snapshots](assets/institutional-token-contracts.svg)
 
 ---
 
